@@ -1,0 +1,2605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Princess 💗</title>
+
+<style>
+
+/* =========================================================
+   BASIC RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    color: #64213d;
+
+    background:
+        radial-gradient(circle at 10% 10%, rgba(255,255,255,.7), transparent 25%),
+        radial-gradient(circle at 90% 20%, rgba(255,255,255,.5), transparent 25%),
+        linear-gradient(135deg, #ff4f87, #ff7eb3, #f9a8d4, #e879f9);
+}
+
+
+/* =========================================================
+   BACKGROUND BLOBS
+========================================================= */
+
+.blob {
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.14);
+    filter: blur(80px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.blob-one {
+    top: -200px;
+    left: -180px;
+}
+
+.blob-two {
+    right: -200px;
+    bottom: -200px;
+}
+
+
+/* =========================================================
+   FLOATING HEARTS
+========================================================= */
+
+.heart {
+    position: fixed;
+    bottom: -80px;
+    z-index: 2;
+    pointer-events: none;
+
+    animation: floatHeart linear forwards;
+}
+
+@keyframes floatHeart {
+
+    0% {
+        transform:
+            translateY(0)
+            rotate(0deg)
+            scale(.7);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translateY(-110vh)
+            rotate(360deg)
+            scale(1.3);
+        opacity: 0;
+    }
+}
+
+
+/* =========================================================
+   SPARKLES
+========================================================= */
+
+.sparkle {
+    position: fixed;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: white;
+    pointer-events: none;
+    z-index: 1;
+
+    animation: sparkle 3s infinite ease-in-out;
+}
+
+@keyframes sparkle {
+
+    0%, 100% {
+        opacity: 0;
+        transform: scale(.2);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.5);
+    }
+}
+
+
+/* =========================================================
+   MAIN CONTAINER
+========================================================= */
+
+.page {
+    position: relative;
+    z-index: 5;
+
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 60px 20px;
+}
+
+
+/* =========================================================
+   MAIN CARD
+========================================================= */
+
+.card {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 70px 65px;
+
+    background: rgba(255,255,255,.94);
+
+    border-radius: 45px;
+
+    box-shadow:
+        0 35px 100px rgba(100,20,60,.28),
+        0 0 0 2px rgba(255,255,255,.5);
+
+    overflow: hidden;
+    position: relative;
+
+    backdrop-filter: blur(15px);
+
+    animation: cardEnter 1.2s ease;
+}
+
+@keyframes cardEnter {
+
+    from {
+        opacity: 0;
+        transform: translateY(70px) scale(.93);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* =========================================================
+   DECORATIVE CORNERS
+========================================================= */
+
+.corner {
+    position: absolute;
+    font-size: 70px;
+    color: #ff4f87;
+    opacity: .10;
+}
+
+.corner-1 {
+    top: 10px;
+    left: 20px;
+}
+
+.corner-2 {
+    top: 10px;
+    right: 20px;
+}
+
+.corner-3 {
+    bottom: 10px;
+    left: 20px;
+}
+
+.corner-4 {
+    bottom: 10px;
+    right: 20px;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.hearts-title {
+    text-align: center;
+    font-size: 38px;
+    letter-spacing: 10px;
+
+    animation: heartFloat 2s infinite ease-in-out;
+}
+
+@keyframes heartFloat {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.subtitle {
+    margin-top: 20px;
+
+    text-align: center;
+
+    color: #bd3567;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    letter-spacing: 6px;
+
+    text-transform: uppercase;
+}
+
+h1 {
+    margin-top: 15px;
+
+    text-align: center;
+
+    font-size: 72px;
+
+    color: #f23d78;
+
+    text-shadow:
+        3px 5px 12px rgba(242,61,120,.22);
+}
+
+.name {
+    text-align: center;
+
+    font-size: 52px;
+
+    font-weight: 800;
+
+    color: #b91c5c;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================================
+   DATE
+========================================================= */
+
+.date {
+    width: fit-content;
+
+    margin: 25px auto;
+
+    padding: 14px 32px;
+
+    border-radius: 50px;
+
+    color: #b91c5c;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    background: linear-gradient(
+        135deg,
+        #fff0f6,
+        #ffd8e7
+    );
+
+    border: 2px solid #ffc1d5;
+
+    box-shadow:
+        0 10px 25px rgba(214,51,108,.12);
+}
+
+
+/* =========================================================
+   CAKE
+========================================================= */
+
+.cake {
+    text-align: center;
+
+    font-size: 120px;
+
+    margin: 15px 0 20px;
+
+    animation: cakeBounce 2s infinite ease-in-out;
+}
+
+@keyframes cakeBounce {
+
+    0%,100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.intro {
+    text-align: center;
+
+    color: #f23d78;
+
+    font-size: 27px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+.intro-text {
+    text-align: center;
+
+    max-width: 800px;
+
+    margin: auto;
+
+    font-size: 18px;
+
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   PHOTO SECTION
+========================================================= */
+
+.photo-section {
+    margin: 60px auto 45px;
+
+    text-align: center;
+}
+
+.photo-label {
+    color: #b91c5c;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+}
+
+
+/* BIG PHOTO FRAME */
+
+.photo-frame {
+    width: 390px;
+    height: 390px;
+
+    margin: auto;
+
+    padding: 12px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff2f75,
+            #ff79a8,
+            #f9a8d4,
+            #d946ef
+        );
+
+    box-shadow:
+        0 20px 55px rgba(190,24,93,.3);
+
+    position: relative;
+
+    animation:
+        photoFloat 4s infinite ease-in-out;
+}
+
+.photo-frame::before {
+    content: "♥";
+
+    position: absolute;
+
+    top: -18px;
+    right: 30px;
+
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+
+    border-radius: 50%;
+
+    color: #ff3f7d;
+
+    font-size: 28px;
+
+    box-shadow:
+        0 8px 20px rgba(190,24,93,.2);
+
+    z-index: 2;
+}
+
+.photo-frame::after {
+    content: "♥";
+
+    position: absolute;
+
+    bottom: 20px;
+    left: -20px;
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+
+    border-radius: 50%;
+
+    color: #ff3f7d;
+
+    font-size: 25px;
+
+    box-shadow:
+        0 8px 20px rgba(190,24,93,.2);
+
+    z-index: 2;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 8px solid white;
+}
+
+@keyframes photoFloat {
+
+    0%,100% {
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+    50% {
+        transform:
+            translateY(-12px)
+            rotate(1deg);
+    }
+}
+
+.photo-caption {
+    margin-top: 25px;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: #c02661;
+}
+
+
+/* =========================================================
+   PHOTO INSTRUCTION BOX
+========================================================= */
+
+.photo-instruction {
+    max-width: 650px;
+
+    margin: 25px auto 0;
+
+    padding: 15px 25px;
+
+    border-radius: 18px;
+
+    color: #9d4263;
+
+    background: #fff3f8;
+
+    border: 1px dashed #f5a3bf;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.divider {
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin: 55px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+
+    height: 2px;
+
+    flex: 1;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #f7a3bf,
+            transparent
+        );
+}
+
+.divider span {
+    font-size: 28px;
+}
+
+
+/* =========================================================
+   GENERAL TEXT
+========================================================= */
+
+p {
+    font-size: 17px;
+
+    line-height: 1.95;
+
+    margin: 18px auto;
+
+    max-width: 850px;
+}
+
+.highlight {
+    color: #c02661;
+
+    font-size: 20px;
+
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   LOVE LETTER
+========================================================= */
+
+.love-letter {
+    margin-top: 45px;
+
+    padding: 55px 55px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff8fb,
+            #fff0f6
+        );
+
+    border: 2px solid #ffd0df;
+
+    border-radius: 35px;
+
+    box-shadow:
+        inset 0 0 40px rgba(255,79,135,.04),
+        0 20px 45px rgba(190,24,93,.08);
+
+    text-align: left;
+}
+
+.love-letter h2 {
+    text-align: center;
+
+    color: #d52d69;
+
+    font-size: 34px;
+
+    margin-bottom: 35px;
+}
+
+.love-letter p {
+    max-width: 100%;
+
+    font-size: 17px;
+
+    line-height: 2;
+}
+
+.love-letter strong {
+    color: #c02661;
+}
+
+.signature {
+    text-align: right;
+
+    color: #c02661;
+
+    font-size: 21px;
+
+    font-weight: bold;
+
+    margin-top: 45px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   WISH SECTION
+========================================================= */
+
+.section-heading {
+    text-align: center;
+
+    color: #c02661;
+
+    font-size: 34px;
+
+    margin-top: 60px;
+
+    margin-bottom: 30px;
+}
+
+.wishes {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+.wish {
+    padding: 30px 22px;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff8fb,
+            #ffeaf3
+        );
+
+    border: 1px solid #ffd1df;
+
+    text-align: center;
+
+    transition: .35s;
+}
+
+.wish:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 18px 35px rgba(190,24,93,.15);
+}
+
+.wish-icon {
+    font-size: 45px;
+
+    margin-bottom: 12px;
+}
+
+.wish h3 {
+    color: #d52d69;
+
+    font-size: 20px;
+}
+
+.wish p {
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.button-area {
+    text-align: center;
+
+    margin-top: 55px;
+}
+
+button {
+    border: none;
+
+    padding: 18px 45px;
+
+    border-radius: 50px;
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff2f75,
+            #d61f64
+        );
+
+    box-shadow:
+        0 12px 30px rgba(214,31,100,.3);
+
+    transition: .3s;
+}
+
+button:hover {
+    transform:
+        translateY(-5px)
+        scale(1.04);
+
+    box-shadow:
+        0 18px 40px rgba(214,31,100,.4);
+}
+
+
+/* =========================================================
+   SURPRISE
+========================================================= */
+
+.surprise {
+    display: none;
+
+    margin-top: 45px;
+
+    padding: 50px 40px;
+
+    border-radius: 32px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f7,
+            #fce7f3,
+            #fae8ff
+        );
+
+    border: 2px solid #ffc5d8;
+
+    animation: surprise .8s ease;
+}
+
+@keyframes surprise {
+
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.surprise h2 {
+    color: #ec3d7b;
+
+    font-size: 34px;
+
+    margin-bottom: 25px;
+}
+
+.surprise p {
+    max-width: 800px;
+}
+
+
+/* =========================================================
+   BIG HEART
+========================================================= */
+
+.big-heart {
+    text-align: center;
+
+    font-size: 110px;
+
+    margin: 20px 0;
+
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+
+    0% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(1.15);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+
+    60% {
+        transform: scale(1.18);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+/* =========================================================
+   FOREVER SECTION
+========================================================= */
+
+.forever {
+    margin-top: 60px;
+
+    padding: 55px 35px;
+
+    border-radius: 35px;
+
+    color: white;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff2f75,
+            #e83e8c,
+            #c02661,
+            #a855f7
+        );
+
+    box-shadow:
+        0 25px 50px rgba(190,24,93,.28);
+}
+
+.forever h2 {
+    font-size: 42px;
+
+    margin-bottom: 20px;
+}
+
+.forever p {
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+    text-align: center;
+
+    margin-top: 50px;
+
+    color: #a94d70;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .card {
+        padding: 55px 35px;
+    }
+
+    h1 {
+        font-size: 60px;
+    }
+
+    .wishes {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .page {
+        padding: 20px 10px;
+    }
+
+    .card {
+        padding: 40px 18px;
+
+        border-radius: 28px;
+    }
+
+    .hearts-title {
+        font-size: 25px;
+
+        letter-spacing: 4px;
+    }
+
+    .subtitle {
+        font-size: 10px;
+
+        letter-spacing: 3px;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    .name {
+        font-size: 35px;
+    }
+
+    .date {
+        font-size: 14px;
+
+        padding: 12px 20px;
+    }
+
+    .cake {
+        font-size: 80px;
+    }
+
+    .intro {
+        font-size: 22px;
+    }
+
+    .intro-text {
+        font-size: 15px;
+    }
+
+    .photo-frame {
+        width: 270px;
+        height: 270px;
+    }
+
+    .photo-caption {
+        font-size: 19px;
+    }
+
+    .love-letter {
+        padding: 32px 20px;
+
+        border-radius: 25px;
+    }
+
+    .love-letter h2 {
+        font-size: 26px;
+    }
+
+    .love-letter p {
+        font-size: 15px;
+
+        line-height: 1.85;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .highlight {
+        font-size: 17px;
+    }
+
+    .wishes {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .surprise {
+        padding: 35px 20px;
+    }
+
+    .surprise h2 {
+        font-size: 26px;
+    }
+
+    .big-heart {
+        font-size: 80px;
+    }
+
+    .forever {
+        padding: 40px 20px;
+    }
+
+    .forever h2 {
+        font-size: 30px;
+    }
+
+    .forever p {
+        font-size: 15px;
+    }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 400px) {
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .name {
+        font-size: 30px;
+    }
+
+    .photo-frame {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     BACKGROUND
+========================================================= -->
+
+<div class="blob blob-one"></div>
+<div class="blob blob-two"></div>
+
+
+<!-- =========================================================
+     MAIN PAGE
+========================================================= -->
+
+<div class="page">
+
+<div class="card">
+
+
+<!-- DECORATIVE HEARTS -->
+
+<div class="corner corner-1">♡</div>
+<div class="corner corner-2">♡</div>
+<div class="corner corner-3">♡</div>
+<div class="corner corner-4">♡</div>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<div class="hearts-title">
+    💗 💕 💖 💕 💗
+</div>
+
+<div class="subtitle">
+    A Special Birthday For Someone Special
+</div>
+
+<h1>
+    Happy Birthday!
+</h1>
+
+<div class="name">
+    Princess 👑
+</div>
+
+<div class="date">
+    🎂 August 13, 2006 🎂
+</div>
+
+
+<!-- CAKE -->
+
+<div class="cake">
+    🎂
+</div>
+
+
+<div class="intro">
+    Happy Birthday, Bi! ❤️
+</div>
+
+<p class="intro-text">
+
+    Today isn't just another day.
+    Today is the day we celebrate you,
+    the beautiful person who makes this world
+    a little brighter simply by being in it.
+
+</p>
+
+
+<!-- =========================================================
+     PRINCESS PHOTO TEMPLATE
+========================================================= -->
+
+<div class="photo-section">
+
+    <div class="photo-label">
+        ✨ THE BEAUTIFUL GIRL I'M CELEBRATING ✨
+    </div>
+
+
+    <div class="photo-frame">
+
+        <img
+            src="babyko.jpg"
+            alt="Princess"
+        >
+
+    </div>
+
+
+    <div class="photo-caption">
+        👑 My Beautiful Princess 👑
+    </div>
+
+</div>
+
+
+<!-- DIVIDER -->
+
+<div class="divider">
+    <span>💗</span>
+</div>
+
+
+<!-- =========================================================
+     LONG LOVE LETTER
+========================================================= -->
+
+<div class="love-letter">
+
+<h2>
+    💌 A Letter From My Heart to You, Princess 💌
+</h2>
+
+
+<p>
+    My dearest Princess,
+</p>
+
+
+<p>
+    Today is your birthday, and honestly, I don't know if there
+    is a perfect way to write everything that I want to say to
+    you. I could write hundreds of paragraphs, thousands of
+    words, and still feel like I haven't said enough. But even
+    if words can never completely explain what is in my heart,
+    I still want to try, because you deserve to know how much
+    you mean to me.
+</p>
+
+
+<p>
+    First of all, <strong>Happy Birthday, Princess.</strong>
+    ❤️ Today is a celebration of you, the person who has become
+    such a beautiful and important part of my life.
+</p>
+
+
+<p>
+    Your birthday reminds me that somewhere in this huge world,
+    on August 13, 2006, someone incredibly special came into
+    existence.
+</p>
+
+
+<p>
+    And somehow, years later, our paths crossed.
+</p>
+
+
+<p>
+    Out of all the people in this world, out of all the places
+    we could have been and all the moments that could have
+    happened differently, I am grateful that life allowed me
+    to know you.
+</p>
+
+
+<p>
+    Sometimes I think about how strange and beautiful life can
+    be. We meet so many people throughout our lives. Some people
+    stay for a short time, some become memories, and some people
+    become a part of our everyday thoughts.
+</p>
+
+
+<p>
+    You became someone I genuinely care about.
+</p>
+
+
+<p>
+    I don't want you to think that I only appreciate you because
+    today is your birthday. I appreciate you even on the ordinary
+    days—the days when nothing exciting happens, the days when
+    we are simply talking, laughing, sharing random thoughts,
+    or just spending time together.
+</p>
+
+
+<p>
+    Those ordinary moments are actually some of the moments
+    I treasure the most.
+</p>
+
+
+<p>
+    Because happiness isn't always about huge surprises or
+    expensive gifts. Sometimes happiness is simply having
+    someone who makes you smile when you didn't expect to.
+    Sometimes it is receiving a message from someone you care
+    about. Sometimes it is laughing about something completely
+    random. Sometimes it is simply knowing that someone is there.
+</p>
+
+
+<p>
+    And for me, you have become one of those people.
+</p>
+
+
+<p>
+    Princess, there are so many things about you that I
+    appreciate. Some of them may seem small to you, but those
+    little things are exactly what make you special.
+</p>
+
+
+<p>
+    Your smile, your expressions, your personality, your way of
+    talking, your reactions, your little habits, and even the
+    random things you do without realizing that someone is
+    paying attention.
+</p>
+
+
+<p>
+    Those little things are part of what makes you,
+    <strong>you.</strong>
+</p>
+
+
+<p>
+    And I hope you never feel like you need to change yourself
+    just to become worthy of love or appreciation.
+</p>
+
+
+<p>
+    You don't have to become someone else to be valuable.
+    You don't have to be perfect.
+</p>
+
+
+<p class="highlight">
+    You are already someone worth appreciating simply by
+    being yourself.
+</p>
+
+
+<p>
+    I know there will be days when you don't feel beautiful.
+    There will be days when you question yourself. There might
+    be moments when you feel like you're not doing enough or
+    that you're falling behind everyone else.
+</p>
+
+
+<p>
+    When those days come, I hope you remember this letter.
+</p>
+
+
+<p>
+    Remember that your worth isn't measured by one bad day,
+    one mistake, one failure, one problem, or one person's
+    opinion of you.
+</p>
+
+
+<p>
+    You are so much more than your mistakes.
+    You are so much more than your insecurities.
+    You are so much more than the things you think you need
+    to improve.
+</p>
+
+
+<p>
+    You are a person with dreams, feelings, hopes, fears,
+    strengths, weaknesses, and a future that is still waiting
+    to unfold.
+</p>
+
+
+<p>
+    And I hope you continue moving forward even when the road
+    becomes difficult.
+</p>
+
+
+<p>
+    I hope you continue chasing the things that make your heart
+    happy. I hope you never give up on the dreams you have,
+    even when they seem far away.
+</p>
+
+
+<p>
+    I hope you continue believing in yourself even when you
+    temporarily forget how capable you are.
+</p>
+
+
+<p>
+    There will be moments when life doesn't go according to plan.
+    There will be disappointments, misunderstandings, stressful
+    days, and moments when you wonder if everything will
+    eventually be okay.
+</p>
+
+
+<p>
+    But please remember that difficult moments are only moments.
+    They don't define your entire life.
+</p>
+
+
+<p>
+    You still have so many chapters left to write.
+</p>
+
+
+<p>
+    There are places you haven't visited yet, people you haven't
+    met yet, dreams you haven't achieved yet, sunsets you
+    haven't watched yet, songs you haven't discovered yet,
+    and countless beautiful memories you haven't experienced yet.
+</p>
+
+
+<p class="highlight">
+    Your story is still being written.
+</p>
+
+
+<p>
+    And I hope you never rush through it just because you think
+    everyone else is ahead of you.
+</p>
+
+
+<p>
+    You have your own timing.
+    You have your own journey.
+    You have your own story.
+</p>
+
+
+<p>
+    Please don't compare your chapter one to someone else's
+    chapter ten.
+</p>
+
+
+<p>
+    I want you to be proud of how far you've already come.
+    Even if you don't think you've accomplished enough, look at
+    everything you've survived, everything you've learned, and
+    everything you've overcome.
+</p>
+
+
+<p class="highlight">
+    You are stronger than you sometimes realize.
+</p>
+
+
+<p>
+    And I hope that as you grow older, you become even more
+    confident in yourself. I hope you become the person you have
+    always wanted to become—not because other people expect you
+    to, but because that is what makes you happy.
+</p>
+
+
+<p>
+    I want you to experience a life filled with genuine
+    happiness. Not the kind of happiness you have to pretend
+    to have, but the kind that makes you smile when nobody is
+    watching.
+</p>
+
+
+<p>
+    I hope you have mornings where you wake up excited for the
+    day. I hope you have nights where you go to sleep feeling
+    peaceful. I hope you have people around you who make you
+    feel safe, valued, respected, and appreciated.
+</p>
+
+
+<p>
+    And whenever you accomplish something, even something small,
+    I hope you remember to be proud of yourself.
+</p>
+
+
+<p class="highlight">
+    You deserve to celebrate yourself.
+</p>
+
+
+<p>
+    You deserve to look in the mirror and say,
+    "I'm proud of the person I'm becoming."
+</p>
+
+
+<p>
+    And Princess, I hope you know that your birthday isn't just
+    about getting older. It's also about celebrating everything
+    that makes you who you are today.
+</p>
+
+
+<p>
+    Every experience you've had.
+    Every lesson you've learned.
+    Every mistake you've made.
+    Every time you've laughed.
+    Every time you've cried.
+    Every person you've met.
+    Every dream you've had.
+</p>
+
+
+<p>
+    All of those things helped create the person I know today.
+</p>
+
+
+<p>
+    And I am grateful that I get to know that person.
+</p>
+
+
+<p>
+    I am grateful for every conversation we've shared.
+    I am grateful for every laugh.
+    I am grateful for every silly moment.
+    I am grateful for every serious conversation.
+    I am grateful for every little memory.
+</p>
+
+
+<p>
+    Even the moments that may seem insignificant now can become
+    some of the memories we remember years later.
+</p>
+
+
+<p>
+    That's why I want to appreciate the present instead of
+    constantly worrying about what comes next.
+</p>
+
+
+<p class="highlight">
+    Right now, I am simply thankful that you are here.
+</p>
+
+
+<p>
+    Thankful that you exist.
+</p>
+
+
+<p>
+    Thankful that I met you.
+</p>
+
+
+<p>
+    Thankful for every moment you've allowed me to share
+    with you.
+</p>
+
+
+<p>
+    And thankful for every memory we still haven't created.
+</p>
+
+
+<p>
+    If I could give you one gift that couldn't be wrapped in
+    a box, I would give you the ability to see yourself the
+    way the people who truly care about you see you.
+</p>
+
+
+<p>
+    I would let you see how your smile can brighten someone's day.
+</p>
+
+
+<p>
+    I would let you see how your presence can make a moment
+    feel different.
+</p>
+
+
+<p>
+    I would let you see how much potential you have.
+</p>
+
+
+<p>
+    I would let you see all the beautiful possibilities waiting
+    for you in the future.
+</p>
+
+
+<p>
+    Maybe then you would understand why I think you are someone
+    worth appreciating, respecting, supporting, and caring about.
+</p>
+
+
+<p>
+    I don't expect you to have everything figured out.
+    Nobody does.
+</p>
+
+
+<p>
+    What matters is that you keep learning, keep growing, and
+    keep becoming the person you want to be.
+</p>
+
+
+<p>
+    And if you ever feel lost, take a breath. Look at how far
+    you've already come. Then take one more step.
+</p>
+
+
+<p>
+    You don't have to solve your entire future in one day.
+</p>
+
+
+<p class="highlight">
+    One step at a time is still progress.
+</p>
+
+
+<p>
+    One small achievement is still an achievement.
+</p>
+
+
+<p>
+    One happy moment is still worth celebrating.
+</p>
+
+
+<p>
+    So today, Princess, please don't think about all the things
+    you haven't accomplished yet.
+</p>
+
+
+<p>
+    Think about everything you have already survived.
+</p>
+
+
+<p>
+    Think about the people who love you.
+</p>
+
+
+<p>
+    Think about the dreams you still want to chase.
+</p>
+
+
+<p>
+    Think about all the beautiful days that are still ahead.
+</p>
+
+
+<p>
+    And most importantly, remember to smile.
+</p>
+
+
+<p>
+    Because today is your day.
+</p>
+
+
+<p>
+    Today is a reminder that your existence matters.
+</p>
+
+
+<p>
+    Your life matters.
+</p>
+
+
+<p>
+    Your dreams matter.
+</p>
+
+
+<p>
+    Your happiness matters.
+</p>
+
+
+<p class="highlight">
+    And you matter.
+</p>
+
+
+<p>
+    I hope that one day, when you look back at this birthday,
+    you remember more than just the cake, the pictures, the
+    greetings, and the gifts.
+</p>
+
+
+<p>
+    I hope you remember that someone took the time to create
+    something special for you because they genuinely wanted
+    you to know how special you are.
+</p>
+
+
+<p>
+    I hope you remember this little website.
+</p>
+
+
+<p>
+    I hope you remember the picture.
+</p>
+
+
+<p>
+    I hope you remember the birthday message.
+</p>
+
+
+<p>
+    But most of all, I hope you remember the feeling behind
+    all of it.
+</p>
+
+
+<p>
+    The feeling of being appreciated.
+</p>
+
+
+<p>
+    The feeling of being celebrated.
+</p>
+
+
+<p>
+    The feeling of knowing that someone is genuinely happy
+    that you exist.
+</p>
+
+
+<p>
+    Princess, if there is one thing I want you to take from
+    this entire letter, it is this:
+</p>
+
+
+<p class="highlight">
+    Please never forget how special you are.
+</p>
+
+
+<p>
+    Don't let one person's opinion make you question your worth.
+</p>
+
+
+<p>
+    Don't let one mistake make you believe you're a failure.
+</p>
+
+
+<p>
+    Don't let one bad day convince you that your life is bad.
+</p>
+
+
+<p>
+    And don't let fear stop you from becoming the person you're
+    meant to be.
+</p>
+
+
+<p>
+    Keep going.
+</p>
+
+
+<p>
+    Keep dreaming.
+</p>
+
+
+<p>
+    Keep smiling.
+</p>
+
+
+<p>
+    Keep learning.
+</p>
+
+
+<p>
+    Keep growing.
+</p>
+
+
+<p>
+    Keep being the beautiful person that you are.
+</p>
+
+
+<p>
+    And whenever you achieve something you've been working hard
+    for, I hope you look back and realize that all the effort
+    was worth it.
+</p>
+
+
+<p>
+    I hope your future is filled with opportunities that make
+    you excited, people who genuinely care about you, and
+    memories that make you smile whenever you remember them.
+</p>
+
+
+<p>
+    I hope you get to experience the kind of happiness that you
+    don't have to force.
+</p>
+
+
+<p>
+    The kind of happiness that simply feels peaceful.
+</p>
+
+
+<p>
+    And on the days when life becomes difficult, I hope you
+    remember that difficult days don't last forever.
+</p>
+
+
+<p>
+    Tomorrow can be different.
+</p>
+
+
+<p>
+    The next chapter can be better.
+</p>
+
+
+<p>
+    There is always another beautiful moment waiting somewhere
+    ahead.
+</p>
+
+
+<p class="highlight">
+    So don't give up on your story.
+</p>
+
+
+<p>
+    There is still so much of it left to write.
+</p>
+
+
+<p>
+    And Princess, thank you.
+</p>
+
+
+<p>
+    Thank you for the smiles.
+    Thank you for the conversations.
+    Thank you for the memories.
+    Thank you for the moments.
+    Thank you for simply being yourself.
+</p>
+
+
+<p>
+    I may not always know the perfect thing to say. I may not
+    always know exactly how to express what I feel. But I hope
+    this letter makes one thing clear:
+</p>
+
+
+<p class="highlight">
+    You are incredibly important to me. ❤️
+</p>
+
+
+<p>
+    And on this special day, I want you to know that I am
+    genuinely wishing the best for you.
+</p>
+
+
+<p>
+    May this new year of your life bring you more reasons
+    to smile.
+</p>
+
+
+<p>
+    May you accomplish the dreams you have been working for.
+</p>
+
+
+<p>
+    May you discover new things about yourself.
+</p>
+
+
+<p>
+    May you become stronger without losing your kindness.
+</p>
+
+
+<p>
+    May you become wiser without losing your beautiful heart.
+</p>
+
+
+<p>
+    May you become more confident without forgetting the person
+    you were before.
+</p>
+
+
+<p>
+    And may you always have a reason to believe that tomorrow
+    can be beautiful.
+</p>
+
+
+<p>
+    I hope this birthday is only the beginning of an amazing
+    new chapter for you.
+</p>
+
+
+<p>
+    A chapter filled with laughter.
+</p>
+
+
+<p>
+    A chapter filled with growth.
+</p>
+
+
+<p>
+    A chapter filled with unforgettable memories.
+</p>
+
+
+<p>
+    A chapter filled with dreams becoming reality.
+</p>
+
+
+<p>
+    And a chapter where you finally realize just how incredible
+    you really are.
+</p>
+
+
+<p>
+    Princess, today I don't want you to worry about being perfect.
+</p>
+
+
+<p>
+    I don't want you to worry about the future.
+</p>
+
+
+<p>
+    I don't want you to worry about things that haven't happened
+    yet.
+</p>
+
+
+<p class="highlight">
+    Just enjoy today.
+</p>
+
+
+<p>
+    Enjoy your birthday.
+</p>
+
+
+<p>
+    Enjoy being celebrated.
+</p>
+
+
+<p>
+    Enjoy being surrounded by people who care about you.
+</p>
+
+
+<p>
+    And please remember that you deserve every bit of happiness
+    that comes your way.
+</p>
+
+
+<p>
+    Happy Birthday, Princess. 🎂👑❤️
+</p>
+
+
+<p>
+    I hope you smile when you read this.
+</p>
+
+
+<p>
+    I hope you feel appreciated.
+</p>
+
+
+<p>
+    I hope you feel loved.
+</p>
+
+
+<p>
+    And I hope that even after you close this website, these
+    words stay somewhere in your heart.
+</p>
+
+
+<p>
+    Because every word here was written with one simple purpose:
+</p>
+
+
+<p class="highlight">
+    To remind you that you are someone worth celebrating.
+</p>
+
+
+<p>
+    Not only today.
+</p>
+
+
+<p class="highlight">
+    But every single day. ❤️
+</p>
+
+
+<div class="signature">
+
+    Happy Birthday, Princess. 👑❤️
+    <br><br>
+
+    With all my heart,
+    <br>
+
+    Someone who is truly grateful
+    that you are part of his life. 💗
+
+</div>
+
+</div>
+
+
+<!-- =========================================================
+     WISHES
+========================================================= -->
+
+<h2 class="section-heading">
+    🌸 My Birthday Wishes For You 🌸
+</h2>
+
+
+<div class="wishes">
+
+
+<div class="wish">
+
+    <div class="wish-icon">🌷</div>
+
+    <h3>Happiness</h3>
+
+    <p>
+        May your life always have little reasons
+        to smile, laugh, and appreciate every day.
+    </p>
+
+</div>
+
+
+<div class="wish">
+
+    <div class="wish-icon">✨</div>
+
+    <h3>Your Dreams</h3>
+
+    <p>
+        May every dream you carry in your heart
+        slowly become a beautiful reality.
+    </p>
+
+</div>
+
+
+<div class="wish">
+
+    <div class="wish-icon">💗</div>
+
+    <h3>Love</h3>
+
+    <p>
+        May you always be surrounded by people
+        who genuinely appreciate and care about you.
+    </p>
+
+</div>
+
+
+<div class="wish">
+
+    <div class="wish-icon">🌟</div>
+
+    <h3>Success</h3>
+
+    <p>
+        May every challenge teach you something
+        and every achievement make you proud.
+    </p>
+
+</div>
+
+
+<div class="wish">
+
+    <div class="wish-icon">🦋</div>
+
+    <h3>Growth</h3>
+
+    <p>
+        May you continue becoming the person
+        you dream of becoming.
+    </p>
+
+</div>
+
+
+<div class="wish">
+
+    <div class="wish-icon">🌹</div>
+
+    <h3>Beautiful Memories</h3>
+
+    <p>
+        May this new chapter of your life be
+        filled with moments worth remembering.
+    </p>
+
+</div>
+
+
+</div>
+
+
+<!-- =========================================================
+     SURPRISE BUTTON
+========================================================= -->
+
+<div class="button-area">
+
+<button onclick="openSurprise()">
+    💌 Open One More Message
+</button>
+
+</div>
+
+
+<!-- =========================================================
+     SURPRISE MESSAGE
+========================================================= -->
+
+<div class="surprise" id="surprise">
+
+<h2>
+    💗 Princess, One Last Thing...
+</h2>
+
+
+<p>
+    If you have reached this part of the website, I hope you
+    know that every section was made with you in mind.
+</p>
+
+
+<p>
+    The colors, the hearts, the picture frame, the birthday
+    wishes, and especially the letter are all here because
+    today is about celebrating someone special.
+</p>
+
+
+<p>
+    You.
+</p>
+
+
+<p>
+    I hope this little surprise made you smile.
+</p>
+
+
+<p>
+    And if it made you emotional, just remember that those
+    emotions came from knowing that someone took the time to
+    remind you how valuable you are.
+</p>
+
+
+<p>
+    Life will continue to change. We will continue to grow.
+    Things around us will change, and new chapters will come.
+</p>
+
+
+<p>
+    But I hope the memories we create along the way will always
+    be something worth looking back on.
+</p>
+
+
+<p class="highlight">
+    Happy Birthday, Princess. You deserve a beautiful day,
+    a beautiful future, and countless reasons to smile. ❤️
+</p>
+
+
+<div class="big-heart">
+    ❤️
+</div>
+
+
+<p class="highlight">
+    Never forget how special you are. 👑
+</p>
+
+</div>
+
+
+<!-- =========================================================
+     FOREVER
+========================================================= -->
+
+<div class="forever">
+
+<h2>
+    🌹 Forever & Always 🌹
+</h2>
+
+
+<p>
+    Some people become memories.
+</p>
+
+
+<p>
+    Some people become lessons.
+</p>
+
+
+<p>
+    And some people become a beautiful part of our story.
+</p>
+
+
+<p>
+    Princess, I hope every birthday from this day forward
+    gives you another reason to smile at how far you've come.
+</p>
+
+
+<p>
+    Keep dreaming.
+    Keep growing.
+    Keep smiling.
+    Keep shining.
+</p>
+
+
+<p class="highlight" style="color:white;">
+    Happy Birthday, Princess. 👑💗
+</p>
+
+</div>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<div class="footer">
+
+    Made with 💗 especially for Princess
+
+    <br>
+
+    🎂 August 13, 2006 🎂
+
+    <br>
+
+    A little website for a very special person. 👑
+
+</div>
+
+
+</div>
+</div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+
+/* =========================================================
+   SURPRISE
+========================================================= */
+
+function openSurprise() {
+
+    const surprise =
+        document.getElementById("surprise");
+
+    surprise.style.display = "block";
+
+
+    const button =
+        document.querySelector("button");
+
+    button.innerHTML =
+        "💗 Happy Birthday, Princess! 💗";
+
+
+    createHearts();
+
+    createConfetti();
+
+
+    setTimeout(() => {
+
+        surprise.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+
+    }, 300);
+}
+
+
+/* =========================================================
+   FLOATING HEARTS
+========================================================= */
+
+function createHearts() {
+
+    const hearts = [
+        "❤️",
+        "💕",
+        "💗",
+        "💖",
+        "💓",
+        "💞",
+        "💝",
+        "🌸",
+        "✨"
+    ];
+
+
+    for (let i = 0; i < 60; i++) {
+
+        const heart =
+            document.createElement("div");
+
+        heart.className = "heart";
+
+        heart.innerHTML =
+            hearts[
+                Math.floor(
+                    Math.random() *
+                    hearts.length
+                )
+            ];
+
+
+        heart.style.left =
+            Math.random() * 100 + "vw";
+
+
+        heart.style.fontSize =
+            Math.random() * 25 + 15 + "px";
+
+
+        heart.style.animationDuration =
+            Math.random() * 5 + 4 + "s";
+
+
+        document.body.appendChild(heart);
+
+
+        setTimeout(() => {
+            heart.remove();
+        }, 10000);
+    }
+}
+
+
+/* =========================================================
+   AUTOMATIC HEARTS
+========================================================= */
+
+setInterval(() => {
+
+    const heart =
+        document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML =
+        Math.random() > .5
+        ? "❤️"
+        : "💕";
+
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+
+    heart.style.fontSize =
+        Math.random() * 20 + 15 + "px";
+
+
+    heart.style.animationDuration =
+        Math.random() * 5 + 5 + "s";
+
+
+    document.body.appendChild(heart);
+
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+
+}, 900);
+
+
+/* =========================================================
+   SPARKLES
+========================================================= */
+
+function createSparkles() {
+
+    for (let i = 0; i < 40; i++) {
+
+        const sparkle =
+            document.createElement("div");
+
+        sparkle.className = "sparkle";
+
+
+        sparkle.style.left =
+            Math.random() * 100 + "vw";
+
+
+        sparkle.style.top =
+            Math.random() * 100 + "vh";
+
+
+        sparkle.style.animationDelay =
+            Math.random() * 3 + "s";
+
+
+        document.body.appendChild(sparkle);
+    }
+}
+
+
+/* =========================================================
+   CONFETTI
+========================================================= */
+
+function createConfetti() {
+
+    const colors = [
+        "#ff2f75",
+        "#ff7eb3",
+        "#ffd1dc",
+        "#f9a8d4",
+        "#d946ef",
+        "#ffffff"
+    ];
+
+
+    for (let i = 0; i < 120; i++) {
+
+        const piece =
+            document.createElement("div");
+
+
+        piece.style.position = "fixed";
+
+        piece.style.width = "9px";
+
+        piece.style.height = "12px";
+
+        piece.style.left =
+            Math.random() * 100 + "vw";
+
+        piece.style.top = "-20px";
+
+        piece.style.background =
+            colors[
+                Math.floor(
+                    Math.random() *
+                    colors.length
+                )
+            ];
+
+        piece.style.zIndex = "999";
+
+        piece.style.borderRadius =
+            Math.random() > .5
+            ? "50%"
+            : "2px";
+
+
+        document.body.appendChild(piece);
+
+
+        const animation =
+            piece.animate(
+
+                [
+                    {
+                        transform:
+                            "translateY(0) rotate(0deg)",
+                        opacity: 1
+                    },
+
+                    {
+                        transform:
+                            "translateY(110vh) rotate(720deg)",
+                        opacity: 0
+                    }
+                ],
+
+                {
+                    duration:
+                        Math.random() * 3000 + 3000,
+
+                    easing: "linear"
+                }
+            );
+
+
+        animation.onfinish = () => {
+            piece.remove();
+        };
+    }
+}
+
+
+/* =========================================================
+   START
+========================================================= */
+
+createSparkles();
+
+createHearts();
+
+</script>
+
+</body>
+</html>
